@@ -1,0 +1,13 @@
+Test,Passed,Status
+All seven datasets loaded,TRUE,PASS
+Student-module key uniqueness,TRUE,PASS
+Student records preserved after merging,TRUE,PASS
+Valid academic outcomes,TRUE,PASS
+Non-negative click counts,TRUE,PASS
+Non-negative active days,TRUE,PASS
+Valid assessment scores,TRUE,PASS
+Outcome percentages total 100,TRUE,PASS
+Click regression convergence,TRUE,PASS
+Active days regression convergence,TRUE,PASS
+Independent click aggregation,TRUE,PASS
+Dashboard filtering and outcome totals,TRUE,PASS

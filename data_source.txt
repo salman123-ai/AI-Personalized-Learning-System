@@ -1,0 +1,22 @@
+Dataset: Open University Learning Analytics Dataset (OULAD)
+
+Data provider: The Open University, United Kingdom
+
+Repository: UCI Machine Learning Repository
+
+Dataset URL: https://archive.ics.uci.edu/dataset/349/open+university+learning+analytics+dataset
+
+Dataset DOI: https://doi.org/10.24432/C5KK69
+
+Data coverage: 2013–2014
+
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Data format: Seven relational CSV files
+
+Purpose: Secondary quantitative analysis of recorded VLE engagement and academic outcomes.
+
+Dataset reference:
+Kuzilek, J., Hlosta, M. and Zdrahal, Z. (2017) 'Open University Learning Analytics dataset', Scientific Data, 4, article 170171.
+
+Article DOI: https://doi.org/10.1038/sdata.2017.171

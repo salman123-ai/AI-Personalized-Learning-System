@@ -1,0 +1,20 @@
+variable,definition,role
+id_student,Published student identifier (not shown in dashboard),Join key
+code_module,Published module code,Join key
+code_presentation,Published module presentation code,Join key
+presentation,Combined module and presentation identifier,Contextual covariate
+final_result,"Pass, Distinction, Fail or Withdrawn",Outcome
+module_presentation_length,Published module duration in days,Window definition
+date_registration,Registration day relative to module start,Window definition
+date_unregistration,Withdrawal day relative to module start,Window definition
+invalid_rows,Number of invalid VLE rows associated with the record,Quality flag
+total_clicks,Sum of valid clicks during defined whole-course window,Explanatory indicator
+active_days,Distinct days with positive click totals during defined whole-course window,Explanatory indicator
+early_clicks,Sum of valid clicks on days 0-27 within study window,Explanatory indicator
+early_active_days,Distinct days with positive clicks on days 0-27 within study window,Explanatory indicator
+early_eligible,Registered by day 0 and not withdrawn by day 27 with known timing where required,Eligibility flag
+submissions,Distinct non-banked assessment submissions within study window,Supplementary indicator
+mean_score,Unweighted mean of valid recorded assessment scores; missing if no valid scores,Supplementary indicator
+studied_credits,Published study credit load,Control
+num_of_prev_attempts,Published number of previous module attempts,Control
+highest_education,Published highest education category,Control
